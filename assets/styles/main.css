@@ -157,11 +157,17 @@ a {
   background-position: top center;
 }
 
+@media (min-width: 40rem) {
+  .main__container {
+    background-size: cover;
+  }
+}
+
 @media (min-width: 80rem) {
   .main__container {
     background-image: url(../images/bg-desktop.svg);
     background-repeat: no-repeat;
-    background-size: contain;
+    background-size: cover;
     background-position: left -.5rem center;
   }
 }
